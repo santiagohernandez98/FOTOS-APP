@@ -1,0 +1,6 @@
+{
+  "name": "FotoCalifica",
+  "description": "Evaluador con IA de fotos de perfil para apps de citas (Tinder, Bumble), WhatsApp y Facebook, ranking de fotos y asesor Wingman para responder conversaciones e historias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
